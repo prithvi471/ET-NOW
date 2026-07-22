@@ -1,0 +1,88 @@
+[
+  {
+    "RecordId": "M-LOG-2025-001",
+    "EquipmentTag": "Compressor-C104",
+    "Date": "2025-01-15",
+    "Technician": "Alex Mercer",
+    "ActivityType": "Preventive Maintenance",
+    "Description": "Routine 6-month maintenance. Drained crankcase oil. Replaced oil filter elements and cleaned the oil strainer. Inspected discharge valves and replaced gaskets. Refilled crankcase with 45 Liters of fresh ISO VG 46 oil.",
+    "Parameters": {
+      "CrankcaseOilTemp_C": 58,
+      "DischargeTemp_C": 92,
+      "OilPressure_bar": 4.1,
+      "VibrationVelocity_mms": 3.8
+    },
+    "Status": "Normal"
+  },
+  {
+    "RecordId": "M-LOG-2025-002",
+    "EquipmentTag": "Pump-P102",
+    "Date": "2025-02-10",
+    "Technician": "Siddharth Sharma",
+    "ActivityType": "Preventive Maintenance",
+    "Description": "Conducted monthly shaft alignment check and bearing lubrication. Replaced bearing grease with synthetic lubricant. Checked API Plan 52 dual-seal reservoir level; oil level was adequate. No signs of hydrocarbon leakage.",
+    "Parameters": {
+      "BearingTemp_C": 55,
+      "VibrationVelocity_mms": 1.8,
+      "SealCheck": "Passed"
+    },
+    "Status": "Normal"
+  },
+  {
+    "RecordId": "M-LOG-2025-003",
+    "EquipmentTag": "Compressor-C104",
+    "Date": "2025-04-20",
+    "Technician": "Alex Mercer",
+    "ActivityType": "Routine Inspection",
+    "Description": "Quarterly inspection. Checked oil level and visual oil clarity (good). Verified interlock trips. Vibration reading taken on bearing housing.",
+    "Parameters": {
+      "CrankcaseOilTemp_C": 60,
+      "DischargeTemp_C": 98,
+      "OilPressure_bar": 3.8,
+      "VibrationVelocity_mms": 4.2
+    },
+    "Status": "Normal"
+  },
+  {
+    "RecordId": "M-LOG-2025-004",
+    "EquipmentTag": "Pump-P102",
+    "Date": "2025-05-12",
+    "Technician": "Karan Malhotra",
+    "ActivityType": "Routine Inspection",
+    "Description": "Monthly pump check. Topped up buffer fluid (mineral oil) in Plan 52 seal reservoir. Visually inspected casing for leakage. Motor current within bounds.",
+    "Parameters": {
+      "BearingTemp_C": 58,
+      "SealCheck": "Passed"
+    },
+    "Status": "Normal"
+  },
+  {
+    "RecordId": "M-LOG-2025-005",
+    "EquipmentTag": "Compressor-C104",
+    "Date": "2025-07-10",
+    "Technician": "John Doe",
+    "ActivityType": "Corrective Maintenance",
+    "Description": "Emergency callout due to high discharge temperature alarm. Found oil filter severely clogged with carbonized deposits. Drained oil. Synthetic oil stock (ISO VG 46) was empty; refilled with available mineral oil (ISO VG 32) as a temporary measure. Cleaned filter house and restarted. Instructed shift engineer to monitor closely.",
+    "Parameters": {
+      "CrankcaseOilTemp_C": 68,
+      "DischargeTemp_C": 112,
+      "OilPressure_bar": 2.9,
+      "VibrationVelocity_mms": 7.5
+    },
+    "Status": "Warning"
+  },
+  {
+    "RecordId": "M-LOG-2025-006",
+    "EquipmentTag": "Pump-P102",
+    "Date": "2025-08-15",
+    "Technician": "Siddharth Sharma",
+    "ActivityType": "Corrective Maintenance",
+    "Description": "Replaced leaking tandem mechanical seal. Observed slight hydrocarbon fumes around seal gland. Dismantled seal block; found primary seal face scored due to brief dry running. Lapped seal faces, replaced secondary O-rings, and refilled seal reservoir. Realigned motor coupling.",
+    "Parameters": {
+      "BearingTemp_C": 62,
+      "VibrationVelocity_mms": 2.2,
+      "SealCheck": "Passed"
+    },
+    "Status": "Normal"
+  }
+]

@@ -1,0 +1,32 @@
+EQUIPMENT MANUAL: RECIPROCATING COMPRESSOR C-104
+Equipment Tag: Compressor-C104
+Model: RC-70-MAX
+Manufacturer: Heavy Rotating Machinery Corp.
+
+SECTION 1: SPECIFICATIONS & DESCRIPTION
+The Compressor-C104 is a high-pressure reciprocating compressor designed for gas lift operations. 
+- Cylinder Type: Double-acting, two-stage
+- Rated Capacity: 1,200 Nm3/hr
+- Max Discharge Pressure: 15.0 barg
+- Running Speed: 740 RPM
+- Recommended Lubricating Oil: ISO VG 46 (Premium Quality synthetic oil)
+- Oil Crankcase Capacity: 45 Liters
+
+SECTION 2: OPERATIONAL PARAMETERS
+Normal running conditions must be kept within the following limits:
+- Discharge Temperature: 85°C to 110°C (Trip Limit: 120°C)
+- Crankcase Oil Temperature: 50°C to 65°C
+- Oil Pressure: 3.5 to 5.0 bar (Trip Limit: 2.8 bar)
+- Overall Vibration Velocity: < 4.5 mm/s (Alarm Limit: 7.1 mm/s, Trip Limit: 11.2 mm/s)
+
+SECTION 3: SCHEDULED INSPECTIONS & MAINTENANCE
+To ensure safe operations, maintenance technicians must adhere to the following frequency:
+- Every 3 Months: Lubricating oil sampling and wear metal analysis.
+- Every 3 Months: Vibration analysis and check compressor valves.
+- Every 6 Months: Complete crankcase oil change, oil filter replacement, and valve inspection.
+- Every 24 Months: Hydrostatic testing of pressure cylinders at 22.5 barg (1.5x design pressure) per pressure plant regulations.
+
+SECTION 4: TROUBLESHOOTING & COMMON FAILURES
+- High Discharge Temperature: Typically caused by faulty discharge valves or clogged intercooler.
+- High Crankcase Vibration: Clogged oil filter, incorrect oil viscosity (using lower grade like ISO VG 32), or worn crosshead bearings. Use of incorrect oil viscosity leads to high wear on main bearings and eventual trip or valve damage.
+- Low Oil Pressure: Oil pump failure, high crankcase temperature, or clogged suction strainer.

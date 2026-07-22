@@ -1,0 +1,22 @@
+[
+  {
+    "IncidentId": "INC-2025-01",
+    "EquipmentTag": "Compressor-C104",
+    "Date": "2025-07-18",
+    "Title": "High Discharge Temperature Trip and Valve Wear",
+    "Severity": "High",
+    "Description": "The Compressor-C104 tripped on high discharge temperature (122°C, exceeding trip limit of 120°C). Upon opening the first-stage cylinder, maintenance technicians discovered extensive wear on discharge valve rings and heavy carbon buildup. The oil was black and heavily degraded.",
+    "Investigation": "Investigations revealed that on July 10, 2025, the lubricating oil was replaced with ISO VG 32 mineral oil instead of the manufacturer-specified synthetic ISO VG 46 oil. The lighter oil viscosity led to insufficient film thickness, leading to metal-to-metal contact, increased friction, high vibration (recorded at 7.5 mm/s), and thermal degradation of the oil under high discharge temperature.",
+    "CorrectiveActions": "Flushed crankcase completely, replaced the carbonized valves, and filled with certified synthetic ISO VG 46 oil. Updated standard operating procedures to strictly forbid substituting oil grades."
+  },
+  {
+    "IncidentId": "INC-2025-02",
+    "EquipmentTag": "Pump-P102",
+    "Date": "2025-06-18",
+    "Title": "Mechanical Seal Liquid Leakage and Minor Vapor Release",
+    "Severity": "Critical",
+    "Description": "Control room operators noticed a sudden pressure drop in the API Plan 52 seal reservoir for Pump-P102, followed by a local hydrocarbon gas detector alarm near the pump bay. The pump was shut down manually.",
+    "Investigation": "Physical inspection showed mechanical seal face rupture on the outboard seal. The primary seal failed due to thermal shock from dry running, which occurred because a suction-side strainer was completely choked with scale deposits, restricting naphtha flow and causing cavitation and high bearing vibration.",
+    "CorrectiveActions": "Cleaned the suction strainer, replaced the double mechanical seal cartridge, and updated PLC interlocks to trip the motor if the suction pressure drops below 0.8 barg for more than 5 seconds."
+  }
+]

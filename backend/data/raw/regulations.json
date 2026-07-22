@@ -1,0 +1,38 @@
+[
+  {
+    "ClauseId": "REG-FACTORY-ACT-S31",
+    "Source": "The Factories Act, 1948 (Section 31)",
+    "Title": "Safety Requirements for Pressure Plants",
+    "EffectiveDate": "1948-09-23",
+    "LastAmendedDate": "2018-06-01",
+    "Requirements": [
+      "Every pressure vessel or plant operating above atmospheric pressure must be fitted with safety valves and pressure gauges.",
+      "Every such vessel/plant must be subjected to an external examination once in every period of 12 months.",
+      "Every such vessel/plant must be subjected to a hydrostatic test to 1.5 times the design pressure once in every period of 24 months."
+    ]
+  },
+  {
+    "ClauseId": "REG-OISD-129-S53",
+    "Source": "OISD-STD-129 (Section 5.3) - Rotating Equipment Inspection",
+    "Title": "Mandatory Inspection and Lubrication Monitoring",
+    "EffectiveDate": "2004-10-15",
+    "LastAmendedDate": "2022-10-01",
+    "Requirements": [
+      "Vibration analysis on critical rotating machinery (compressors above 100kW, feed pumps) must be conducted at a minimum frequency of once every 3 months.",
+      "Lube oil quality analysis, including viscosity, moisture content, and wear metals (iron, copper), must be performed every 6 months.",
+      "Operational parameters (bearing housing temperatures, casing vibration, seal leakage) must be logged and monitored during routine daily rounds."
+    ]
+  },
+  {
+    "ClauseId": "REG-OISD-116-S62",
+    "Source": "OISD-STD-116 (Section 6.2) - Fire Protection for Hydrocarbon Pumps",
+    "Title": "Mechanical Seals for Flammable Fluids",
+    "EffectiveDate": "1998-04-12",
+    "LastAmendedDate": "2020-12-01",
+    "Requirements": [
+      "All centrifugal pumps handling Class A (flash point < 23°C) or Class B (flash point 23°C to 65°C) flammable hydrocarbons must be equipped with double mechanical seals (tandem or back-to-back).",
+      "API Plan 52 (tandem seal with external buffer fluid reservoir) or API Plan 53 (pressurized barrier fluid) must be deployed to capture potential primary seal leakage.",
+      "Buffer or barrier fluid level and pressure must be monitored with low-level/high-pressure transmitter alarms linked to the Distributed Control System (DCS)."
+    ]
+  }
+]

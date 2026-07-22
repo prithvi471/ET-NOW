@@ -1,0 +1,34 @@
+[
+  {
+    "ProcedureId": "SOP-COMP-MAINT-01",
+    "Title": "Standard Maintenance Procedure for Gas Lift Compressor C-104",
+    "EquipmentTag": "Compressor-C104",
+    "Author": "R. K. Sen (Maintenance Manager)",
+    "RevisionDate": "2015-08-10",
+    "ReferenceClause": "REG-OISD-129-S53 (specifically referencing OISD-129 2012 edition)",
+    "Steps": [
+      "Obtain hot work permit and isolate the compressor feed line.",
+      "Drain the crankcase oil into container and check for metal shavings.",
+      "Replace the oil filter cartridge (P/N FC-RC70).",
+      "Refill with 45L of oil (viscosity ISO VG 32 or VG 46 as available in stores).",
+      "Re-torque the cylinder head bolts in star pattern.",
+      "Conduct run test. Ensure vibration velocity is under 7.1 mm/s per OISD-129-2012 guidelines."
+    ]
+  },
+  {
+    "ProcedureId": "SOP-PUMP-MAINT-02",
+    "Title": "Mechanical Seal Replacement Protocol for Centrifugal Pumps",
+    "EquipmentTag": "Pump-P102",
+    "Author": "V. Prasad (Mechanical Engineer)",
+    "RevisionDate": "2021-03-04",
+    "ReferenceClause": "REG-OISD-116-S62 (conforming to OISD-116 2020 revision)",
+    "Steps": [
+      "Isolate pump suction and discharge valves, lock out motor electrical starter.",
+      "Drain residual naphtha from casing through drain valve into slop header.",
+      "Remove spacer coupling and slide out mechanical seal cartridge.",
+      "Install new double mechanical seal cartridge with fresh gaskets.",
+      "Fill seal reservoir with clean buffer oil up to marked level.",
+      "Perform line-up and test reservoir low level switches."
+    ]
+  }
+]

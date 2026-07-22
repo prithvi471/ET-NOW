@@ -1,0 +1,128 @@
+{
+  "overall_accuracy": 0.8,
+  "average_keyword_score": 0.79,
+  "average_citation_score": 0.8,
+  "total_queries_run": 5,
+  "results": [
+    {
+      "query": "What is the recommended lube oil grade for Compressor C-104?",
+      "category": "Equipment Specifications",
+      "expected_keywords": [
+        "ISO VG 46",
+        "synthetic"
+      ],
+      "matched_keywords": [
+        "ISO VG 46",
+        "synthetic"
+      ],
+      "keyword_score": 1.0,
+      "expected_sources": [
+        "c104_manual.txt"
+      ],
+      "matched_sources": [
+        "c104_manual.txt"
+      ],
+      "citation_score": 1.0,
+      "confidence_score": 0.38,
+      "answer_snippet": "Based on industrial documentation, here is what I found regarding your query:\n\nTitle: Standard Maintenance Procedure for Gas Lift Compressor C-104 Equ..."
+    },
+    {
+      "query": "What are the Factory Act safety requirements for pressure plants like C-104?",
+      "category": "Regulatory Safety",
+      "expected_keywords": [
+        "hydrostatic",
+        "24 months",
+        "1.5 times",
+        "safety valves"
+      ],
+      "matched_keywords": [
+        "hydrostatic",
+        "24 months"
+      ],
+      "keyword_score": 0.5,
+      "expected_sources": [
+        "regulations.json"
+      ],
+      "matched_sources": [
+        "regulations.json"
+      ],
+      "citation_score": 1.0,
+      "confidence_score": 0.95,
+      "answer_snippet": "### Compliance Gap Summary Report\nActive compliance checks executed against the asset inventory. **6** gap(s) identified:\n\n1. **[High]** Outdated OISD..."
+    },
+    {
+      "query": "Why did Compressor C-104 fail in July 2025?",
+      "category": "Incident Investigation",
+      "expected_keywords": [
+        "ISO VG 32",
+        "viscosity",
+        "high discharge temperature",
+        "wear",
+        "clogged filter"
+      ],
+      "matched_keywords": [
+        "ISO VG 32",
+        "viscosity",
+        "high discharge temperature",
+        "wear"
+      ],
+      "keyword_score": 0.8,
+      "expected_sources": [
+        "incident_reports.json",
+        "maintenance_records.json"
+      ],
+      "matched_sources": [
+        "incident_reports.json"
+      ],
+      "citation_score": 0.5,
+      "confidence_score": 0.38,
+      "answer_snippet": "Based on industrial documentation, here is what I found regarding your query:\n\nEQUIPMENT MANUAL: RECIPROCATING COMPRESSOR C-104 Equipment Tag: Compres..."
+    },
+    {
+      "query": "What is the bearing housing vibration limit for centrifugal feed pump P-102?",
+      "category": "Equipment Mechanical Limits",
+      "expected_keywords": [
+        "2.8 mm/s",
+        "Alarm Limit: 4.5 mm/s"
+      ],
+      "matched_keywords": [
+        "2.8 mm/s",
+        "Alarm Limit: 4.5 mm/s"
+      ],
+      "keyword_score": 1.0,
+      "expected_sources": [
+        "p102_manual.txt"
+      ],
+      "matched_sources": [
+        "p102_manual.txt"
+      ],
+      "citation_score": 1.0,
+      "confidence_score": 0.38,
+      "answer_snippet": "Based on industrial documentation, here is what I found regarding your query:\n\nEQUIPMENT MANUAL: CENTRIFUGAL PUMP P-102 Equipment Tag: Pump-P102 Servi..."
+    },
+    {
+      "query": "What type of mechanical seal is required for Pump-P102 and what is its flushing plan?",
+      "category": "Mechanical Integrity",
+      "expected_keywords": [
+        "tandem mechanical seal",
+        "Plan 52",
+        "buffer fluid"
+      ],
+      "matched_keywords": [
+        "tandem mechanical seal",
+        "Plan 52"
+      ],
+      "keyword_score": 0.67,
+      "expected_sources": [
+        "p102_manual.txt",
+        "regulations.json"
+      ],
+      "matched_sources": [
+        "p102_manual.txt"
+      ],
+      "citation_score": 0.5,
+      "confidence_score": 0.55,
+      "answer_snippet": "Based on industrial documentation, here is what I found regarding your query:\n\nThe Pump-P102 is a single-stage, end-suction centrifugal pump built to ..."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+EQUIPMENT MANUAL: CENTRIFUGAL PUMP P-102
+Equipment Tag: Pump-P102
+Service: Hydrocarbon Feed Pump
+Model: CF-200-API
+Manufacturer: FluidTech Solutions
+
+SECTION 1: SPECIFICATIONS
+The Pump-P102 is a single-stage, end-suction centrifugal pump built to API 610 standards.
+- Rated Flow Rate: 50 m3/hr
+- Rated Differential Head: 42 meters
+- Operating Speed: 2,900 RPM
+- Fluid Handled: Naphtha (Light Hydrocarbon - Flammable Liquid)
+- Seal Type: Tandem Mechanical Seal (API Plan 52 Dual Seal)
+
+SECTION 2: PROCESS & MECHANICAL LIMITS
+- Max Liquid Temperature: 80°C
+- Suction Pressure: 1.2 to 2.5 barg
+- Discharge Pressure: 5.5 barg
+- Motor Power: 15 kW
+- Bearing Housing Vibration: < 2.8 mm/s RMS (Alarm Limit: 4.5 mm/s, Trip Limit: 7.1 mm/s)
+
+SECTION 3: MANDATORY MAINTENANCE & INSPECTIONS
+- Daily: Check seal oil level (Plan 52 buffer fluid reservoir) and check for external leakage.
+- Monthly: Record bearing temperature and casing vibration.
+- Every 3 Months: Lubrication bearing grease replacement and full inspection of shaft alignment.
+- Every 12 Months: Inspect mechanical seal elements and test low-pressure buffer fluid alarm switches.
+- Every 24 Months: General overhaul of impeller and wear ring clearance verification.
